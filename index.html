@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="声场煲机 iPhone 版的使用帮助、联系邮箱和隐私政策。">
+  <title>声场煲机 · 技术支持与隐私政策</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      font: 100%/1.7 system-ui, -apple-system, "PingFang SC", sans-serif;
+      --bg: #f1f7f5;
+      --card: #fff;
+      --ink: #152a2a;
+      --quiet: #45615e;
+      --border: #cddfda;
+      --link: #075f53;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #101a20; --card: #17262d; --ink: #f0f8f6; --quiet: #b6cfca; --border: #36504f; --link: #83e6cf; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: clamp(1.25rem, 4vw, 3rem); color: var(--ink); background: var(--bg); }
+    main { width: min(100%, 44rem); margin: auto; }
+    header { padding: 1rem 0 1.8rem; }
+    section { margin: 0 0 1rem; padding: clamp(1rem, 4vw, 2rem); border: 1px solid var(--border); border-radius: 1rem; background: var(--card); }
+    h1, h2 { line-height: 1.25; margin: 0 0 .45em; }
+    h1 { font-size: clamp(2rem, 7vw, 3rem); }
+    h2 { font-size: 1.38rem; }
+    h3 { margin-bottom: .25em; font-size: 1.04rem; }
+    p { margin: .5em 0; }
+    nav { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; margin-top: .9rem; }
+    a { color: var(--link); text-underline-offset: .2em; overflow-wrap: anywhere; }
+    a:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
+    .intro, footer { color: var(--quiet); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>声场煲机</h1>
+      <p class="intro">iPhone 版技术支持与隐私政策</p>
+      <nav aria-label="页面导航">
+        <a href="#support">技术支持</a>
+        <a href="#privacy">隐私政策</a>
+      </nav>
+    </header>
+    <section id="support">
+      <h2>技术支持</h2>
+      <p>遇到播放、锁屏或声道测试问题，请发邮件至 <a href="mailto:benzhihan@gmail.com">benzhihan@gmail.com</a>。如方便，可附上 iPhone 型号、iOS 版本，以及问题出现前的操作。</p>
+      <h3>开始煲机</h3>
+      <p>连接耳机，先调低系统音量。选择自动方案或自定义计划，再点击播放。锁屏后可通过系统播放卡片暂停或继续。煲机期间请勿佩戴耳机。</p>
+      <h3>检查左右声道</h3>
+      <p>连接立体声耳机，分别点「左声道」和「右声道」。如果两侧同时出声，请检查 iPhone「设置 → 辅助功能 → 音频与视觉」里的单声道音频开关和左右平衡。</p>
+      <h3>播放中断</h3>
+      <p>耳机断开或系统音频中断时，App 会暂停。恢复连接后，可手动继续。</p>
+    </section>
+    <section id="privacy">
+      <h2>隐私政策</h2>
+      <p>声场煲机的声音播放、计时和左右声道测试均在设备本地完成。App 无需注册或登录，不向开发者服务器传输数据，也不使用第三方分析、广告或跟踪服务。</p>
+      <h3>本地设置</h3>
+      <p>App 将煲机方案、自定义步骤、音量及播放偏好保存在设备上，用于下次打开时恢复设置。你可以在 App 中更改设置。要移除本机保存的全部设置，请在 iPhone 上选择「删除 App」。</p>
+      <h3>支持邮件</h3>
+      <p>若你主动发邮件求助，开发者会收到你的邮箱地址和你发送的内容，并用来处理和回复请求。如需咨询隐私政策或申请删除你主动提供的信息，请联系 <a href="mailto:benzhihan@gmail.com">benzhihan@gmail.com</a>。</p>
+    </section>
+    <footer>适用于 iOS 17.0 及以上版本。</footer>
+  </main>
+</body>
+</html>
